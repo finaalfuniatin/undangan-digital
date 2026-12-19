@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aditya & Amanda - Wedding Invitation</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- 1. HALAMAN PEMBUKA -->
+    <section class="cover">
+
+        <p class="subtitle">THE WEDDING OF</p>
+
+        <h1>Aditya &amp; Amanda</h1>
+
+        <p class="date">20 . 12 . 2027</p>
+
+        <p class="invitation">
+            Dengan penuh rasa syukur, kami mengundang
+            Anda untuk hadir di hari bahagia kami.
+        </p>
+
+        <button id="openInvitation">
+            Buka Undangan
+        </button>
+
+    </section>
+
+
+    <!-- 2. HALAMAN UTAMA -->
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <p class="subtitle">A CELEBRATION OF LOVE</p>
+
+            <h2>Two Hearts, One Beautiful Journey</h2>
+
+            <img src="image/cover.jpg"
+                 alt="Foto Aditya dan Amanda"
+                 class="hero-image">
+
+            <h1>Aditya &amp; Amanda</h1>
+
+            <p>20 Desember 2027</p>
+
+        </section>
+
+
+        <!-- MUSIK LATAR -->
+        <div class="music-control">
+            <audio id="backgroundMusic" loop>
+                <source src="music/backsound.mp3" type="audio/mpeg">
+            </audio>
+
+            <button id="musicButton" type="button" aria-label="Putar atau matikan musik">
+                <span class="vinyl-record">
+                    <img src="image/photo1.jpg" alt="Foto pasangan">
+                </span>
+            </button>
+        </div>
+
+
+        <!-- KATA PENGANTAR -->
+        <section class="quote">
+
+            <p class="section-label">WITH LOVE AND GRATITUDE</p>
+
+            <h2>Our Special Day</h2>
+
+            <p>
+                Merupakan suatu kebahagiaan bagi kami
+                untuk berbagi momen istimewa ini
+                bersama keluarga dan orang-orang terkasih.
+            </p>
+
+        </section>
+
+
+        <!-- PROFIL MEMPELAI -->
+        <section class="couple">
+
+            <p class="section-label">THE BRIDE & GROOM</p>
+
+            <h2>Meet The Couple</h2>
+
+            <div class="couple-container">
+
+                <div class="person">
+                    <img src="image/dansa.jpg"
+                         alt="Foto mempelai pria">
+
+                    <h3>Aditya</h3>
+
+                    <p>Putra dari Bapak ... dan Ibu ...</p>
+                </div>
+
+
+                <div class="person">
+                    <img src="image/bride.jpg"
+                         alt="Foto mempelai wanita">
+
+                    <h3>Amanda</h3>
+
+                    <p>Putri dari Bapak ... dan Ibu ...</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMASI ACARA -->
+        <section class="event">
+
+        <!-- COUNTDOWN -->
+        <section class="countdown">
+
+            <p class="section-label">SAVE THE MOMENT</p>
+
+            <h2>Counting Down to Our Day</h2>
+
+            <p class="countdown-description">
+                Hari bahagia kami semakin dekat.
+                Kami tidak sabar untuk berbagi momen ini bersama Anda.
+            </p>
+
+            <div class="countdown-container">
+
+                <div class="countdown-box">
+                    <h3 id="days">00</h3>
+                    <p>Hari</p>
+                </div>
+
+                <div class="countdown-box">
+                    <h3 id="hours">00</h3>
+                    <p>Jam</p>
+                </div>
+
+                <div class="countdown-box">
+                    <h3 id="minutes">00</h3>
+                    <p>Menit</p>
+                </div>
+
+                <div class="countdown-box">
+                    <h3 id="seconds">00</h3>
+                    <p>Detik</p>
+                </div>
+
+            </div>
+
+            <p id="countdown-message"></p>
+
+        </section>
+
+
+            <p class="section-label">SAVE THE DATE</p>
+
+            <h2>Wedding Event</h2>
+
+            <div class="event-container">
+
+                <div class="event-card">
+
+                    <h3>Akad Nikah</h3>
+
+                    <p>20 Desember 2027</p>
+
+                    <p>08.00 WIB - Selesai</p>
+
+                    <p>Lokasi acara pernikahan</p>
+
+                </div>
+
+
+                <div class="event-card">
+
+                    <h3>Resepsi</h3>
+
+                    <p>20 Desember 2027</p>
+
+                    <p>11.00 WIB - Selesai</p>
+
+                    <p>Lokasi acara pernikahan</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+        <!-- GALERI FOTO -->
+        <section class="gallery">
+
+            <p class="section-label">OUR MEMORIES</p>
+
+            <h2>Captured Moments</h2>
+
+            <p class="gallery-description">
+                Every picture tells a beautiful story.
+                Here are some of our favorite moments.
+            </p>
+
+            <div class="gallery-container">
+
+                <div class="gallery-item gallery-large">
+                    <img src="image/cover.jpg"
+                        alt="Foto utama pasangan">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/photo1.jpg"
+                        alt="Foto kenangan pertama">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/photo2.jpg"
+                        alt="Foto kenangan kedua">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/dansa.jpg"
+                        alt="Foto pasangan berdansa">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/setengah.jpg"
+                        alt="Foto pasangan">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/tangan.jpg"
+                        alt="Foto tangan pasangan">
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- LOKASI -->
+    
+        <section class="location">
+
+            <p class="section-label">WHERE TO GO</p>
+
+            <h2>Wedding Location</h2>
+
+            <p class="location-description">
+                Kami dengan senang hati menantikan
+                kehadiran Anda di hari bahagia kami.
+            </p>
+
+            <div class="location-card">
+
+                <h3>Wedding Venue</h3>
+
+                <p class="venue-name">
+                    Nama Gedung atau Tempat Acara
+                </p>
+
+                <p class="venue-address">
+                    Tuliskan alamat lengkap tempat acara.
+                </p>
+
+                <!-- GOOGLE MAPS -->
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1163.3788663551225!2d109.22665250069619!3d-6.9487547535920875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sid!2sid!4v1797645480071!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                        width="100%"
+                        height="350"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin">
+                    </iframe>
+                </div>
+
+                <!-- TOMBOL PETUNJUK ARAH -->
+                <a
+                    href="https://www.google.com/maps"
+                    target="_blank"
+                    class="map-button">
+
+                    Lihat Petunjuk Arah
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- RSVP -->
+        <section class="rsvp">
+
+            <p class="section-label">KINDLY RESPOND</p>
+
+            <h2>RSVP & Wishes</h2>
+
+            <p>
+                Kehadiran dan doa restu Anda
+                merupakan kebahagiaan bagi kami.
+            </p>
+
+            <p class="coming-soon">
+                Form konfirmasi kehadiran akan kita buat
+                pada tahap berikutnya.
+            </p>
+
+        </section>
+
+
+        <!-- PENUTUP -->
+        <footer>
+
+            <h2>Aditya &amp; Amanda</h2>
+
+            <p>Thank You For Being Part of Our Story</p>
+
+            <p>20 . 12 . 2027</p>
+
+        </footer>
+
+        <section class="rsvp">
+            <p class="section-label">RSVP</p>
+            <h2>Konfirmasi Kehadiran</h2>
+
+            <p class="rsvp-description">
+                Merupakan suatu kebahagiaan bagi kami apabila
+                Anda berkenan hadir di hari istimewa kami.
+            </p>
+
+            <div class="rsvp-card">
+                <form id="rsvpForm">
+
+                    <div class="form-group">
+                        <label for="guestName">Nama Lengkap</label>
+                        <input
+                            type="text"
+                            id="guestName"
+                            placeholder="Masukkan nama Anda"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="attendance">Konfirmasi Kehadiran</label>
+                        <select id="attendance" required>
+                            <option value="">Pilih konfirmasi</option>
+                            <option value="Hadir">Saya akan hadir</option>
+                            <option value="Tidak Hadir">Maaf, saya tidak bisa hadir</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guestCount">Jumlah Tamu</label>
+                        <select id="guestCount">
+                            <option value="1">1 Orang</option>
+                            <option value="2">2 Orang</option>
+                            <option value="3">3 Orang</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guestMessage">Ucapan dan Doa</label>
+                        <textarea
+                            id="guestMessage"
+                            placeholder="Tuliskan ucapan dan doa terbaik..."
+                            rows="5">
+                        </textarea>
+                    </div>
+
+                    <button type="submit" class="rsvp-button">
+                        Kirim Konfirmasi
+                    </button>
+
+                </form>
+            </div>
+        </section>
+
+        <section class="closing">
+
+    <div class="closing-content">
+
+        <p class="closing-label">WITH LOVE</p>
+
+        <h2>Thank You</h2>
+
+        <p class="closing-description">
+            Merupakan suatu kebahagiaan dan kehormatan
+            bagi kami apabila Anda berkenan hadir
+            dan memberikan doa restu.
+        </p>
+
+        <p class="closing-prayer">
+            Terima kasih atas segala doa, perhatian,
+            dan kasih sayang yang diberikan kepada kami.
+        </p>
+
+        <div class="closing-divider"></div>
+
+        <h3>Aditya & Amanda</h3>
+
+        <p class="closing-date">20 Desember 2027</p>
+
+    </div>
+
+</section>
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

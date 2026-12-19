@@ -1,0 +1,1155 @@
+
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* WARNA DAN FONT UTAMA */
+body {
+    font-family: Georgia, serif;
+    background-color: #F8F4EF;
+    color: #403832;
+}
+
+/* HALAMAN PEMBUKA */
+.cover {
+    min-height: 100vh;
+    width: 100%;
+    background-image:
+        linear-gradient(
+            rgba(35, 28, 25, 0.35),
+            rgba(35, 28, 25, 0.45)
+        ),
+        url("../image/cover.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: #FFFFFF;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+/* JUDUL KECIL */
+.subtitle {
+    color: #B18D69;
+    letter-spacing: 6px;
+    font-size: 11px;
+    margin-bottom: 30px;
+}
+
+/* NAMA MEMPELAI */
+.cover h1 {
+    font-size: 52px;
+    font-weight: normal;
+    color: #55483F;
+    margin-bottom: 22px;
+    letter-spacing: 1px;
+}
+
+/* TANGGAL */
+.date {
+    color: #B18D69;
+    letter-spacing: 5px;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* DESKRIPSI */
+.invitation {
+    max-width: 400px;
+    line-height: 1.9;
+    font-size: 14px;
+    color: #81756B;
+    margin-bottom: 35px;
+}
+
+/* TOMBOL */
+button {
+    background-color: #C6A77B;
+    color: #FFFFFF;
+
+    border: 1px solid #C6A77B;
+    border-radius: 30px;
+
+    padding: 14px 35px;
+
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* EFEK KETIKA TOMBOL DISOROT */
+button:hover {
+    background-color: transparent;
+    color: #A88963;
+}
+
+/* RESPONSIVE UNTUK HP */
+@media (max-width: 600px) {
+
+    .cover h1 {
+        font-size: 38px;
+    }
+
+    .subtitle {
+        font-size: 10px;
+        letter-spacing: 4px;
+    }
+
+    .invitation {
+        font-size: 13px;
+    }
+
+}
+
+
+/* PENGATURAN UMUM */
+html {
+    scroll-behavior: smooth;
+}
+
+main section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 34px;
+    font-weight: normal;
+    color: #55483F;
+    margin-bottom: 25px;
+}
+
+.section-label {
+    color: #B18D69;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+/* HERO */
+.hero {
+    background-color: #F2E9E2;
+}
+
+.hero h2 {
+    max-width: 500px;
+    margin: 0 auto 30px;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 550px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+/* QUOTE */
+.quote {
+    max-width: 750px;
+    margin: auto;
+}
+
+.quote p:last-child {
+    color: #81756B;
+    line-height: 2;
+}
+
+/* PROFIL MEMPELAI */
+.couple {
+    background-color: #F2E9E2;
+}
+
+.couple-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.person {
+    width: 250px;
+}
+
+.person img {
+    width: 220px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 120px 120px 5px 5px;
+    margin-bottom: 20px;
+}
+
+.person h3 {
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.person p {
+    color: #81756B;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* INFORMASI ACARA */
+.event-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.event-card {
+    background-color: #F2E9E2;
+    padding: 35px 25px;
+    width: 280px;
+    border: 1px solid #E8D8D0;
+}
+
+.event-card h3 {
+    color: #A88963;
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.event-card p {
+    color: #81756B;
+    line-height: 2;
+    font-size: 13px;
+}
+
+/* GALERI */
+
+/* GALERI FOTO */
+.gallery {
+    background-color: #F2E9E2;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.gallery-description {
+    color: #81756B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 auto 40px;
+    max-width: 450px;
+}
+
+/* SUSUNAN FOTO */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* SETIAP FOTO */
+.gallery-item {
+    height: 250px;
+    overflow: hidden;
+    border-radius: 5px;
+    background-color: #E8D8D0;
+}
+
+/* FOTO DI DALAM GALERI */
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+/* FOTO UTAMA */
+.gallery-large {
+    grid-column: span 2;
+    grid-row: span 2;
+    height: 518px;
+}
+
+/* EFEK HOVER */
+.gallery-item:hover img {
+    transform: scale(1.07);
+}
+
+/* RESPONSIVE TABLET DAN HP */
+@media (max-width: 600px) {
+
+    .gallery {
+        padding: 65px 20px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-item {
+        height: 170px;
+    }
+
+    .gallery-large {
+        grid-column: span 2;
+        grid-row: span 1;
+        height: 230px;
+    }
+
+}
+
+
+/* LOKASI */
+.location p {
+    color: #81756B;
+    line-height: 2;
+}
+
+.map-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 30px;
+    background-color: #C6A77B;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+/* RSVP */
+.rsvp {
+    background-color: #F2E9E2;
+}
+
+.rsvp p {
+    color: #81756B;
+    line-height: 1.8;
+}
+
+.coming-soon {
+    margin-top: 20px;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* FOOTER */
+footer {
+    padding: 55px 20px;
+    text-align: center;
+    background-color: #E8D8D0;
+    color: #55483F;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 12px;
+    line-height: 2;
+    color: #81756B;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+
+    main section {
+        padding: 65px 20px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .hero-image {
+        height: 280px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .couple-container {
+        gap: 40px;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-container img {
+        height: 180px;
+    }
+
+}
+
+
+/* HALAMAN UTAMA DISEMBUNYIKAN SAAT AWAL */
+main {
+    display: none;
+}
+
+/* ANIMASI SAAT HALAMAN UTAMA MUNCUL */
+main {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* COUNTDOWN */
+.countdown {
+    background-color: #F8F4EF;
+}
+
+.countdown-description {
+    max-width: 450px;
+    margin: 0 auto 35px;
+    color: #81756B;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.countdown-box {
+    background-color: #F2E9E2;
+    border: 1px solid #E8D8D0;
+    width: 110px;
+    padding: 22px 10px;
+    border-radius: 5px;
+}
+
+.countdown-box h3 {
+    font-size: 35px;
+    font-weight: normal;
+    color: #A88963;
+    margin-bottom: 8px;
+}
+
+.countdown-box p {
+    font-size: 12px;
+    color: #81756B;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+#countdown-message {
+    margin-top: 25px;
+    color: #A88963;
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* RESPONSIVE COUNTDOWN */
+@media (max-width: 600px) {
+
+    .countdown-container {
+        gap: 10px;
+    }
+
+    .countdown-box {
+        width: 75px;
+        padding: 17px 5px;
+    }
+
+    .countdown-box h3 {
+        font-size: 26px;
+    }
+
+    .countdown-box p {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* TABLET */
+@media screen and (max-width: 900px) {
+
+    main section {
+        padding: 75px 5%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-large {
+        grid-column: span 2;
+        grid-row: span 1;
+        height: 350px;
+    }
+
+    .event-container {
+        gap: 15px;
+    }
+
+}
+
+/* SMARTPHONE */
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    main section {
+        padding: 60px 20px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .cover h1 {
+        font-size: 35px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-image {
+        height: 260px;
+    }
+
+    .couple-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
+    }
+
+    .person {
+        width: 100%;
+    }
+
+    .person img {
+        width: 200px;
+        height: 240px;
+    }
+
+    .event-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .event-card {
+        width: 100%;
+        max-width: 320px;
+        box-sizing: border-box;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-item {
+        height: 160px;
+    }
+
+    .gallery-large {
+        grid-column: span 2;
+        height: 220px;
+    }
+
+    .countdown-container {
+        gap: 8px;
+    }
+
+    .countdown-box {
+        width: 65px;
+    }
+
+    footer {
+        padding: 40px 15px;
+    }
+
+}
+
+/* LAYAR SANGAT KECIL */
+@media screen and (max-width: 360px) {
+
+    .cover h1 {
+        font-size: 28px;
+    }
+
+    .countdown-box {
+        width: 55px;
+    }
+
+    .countdown-box h3 {
+        font-size: 22px;
+    }
+
+}
+
+
+/* =================================
+   ANIMATION WEBSITE
+================================= */
+
+/* ANIMASI FADE IN */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* ANIMASI SLIDE UP */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ANIMASI ZOOM */
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ANIMASI HALAMAN PEMBUKA */
+.cover h1 {
+    animation: slideUp 1.2s ease both;
+}
+
+.cover .subtitle {
+    animation: fadeIn 1.5s ease both;
+}
+
+.cover .date {
+    animation: slideUp 1.5s ease both;
+}
+
+.cover button {
+    animation: slideUp 1.8s ease both;
+}
+
+/* ANIMASI FOTO UTAMA */
+.hero-image {
+    animation: zoomIn 1.5s ease both;
+}
+
+/* ANIMASI HOVER TOMBOL */
+button,
+.map-button {
+    transition: all 0.4s ease;
+}
+
+button:hover,
+.map-button:hover {
+    background-color: #A88963;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(120, 90, 65, 0.15);
+}
+
+/* ANIMASI FOTO GALERI */
+.gallery-item {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(80, 60, 45, 0.15);
+}
+
+/* ANIMASI KARTU ACARA */
+.event-card {
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(80, 60, 45, 0.10);
+}
+
+/* ANIMASI FOTO MEMPELAI */
+.person img {
+    transition: transform 0.5s ease;
+}
+
+.person img:hover {
+    transform: scale(1.04);
+}
+
+/* ANIMASI ELEMEN SAAT SCROLL */
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* PENGATURAN AKSESIBILITAS */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+
+/* GOOGLE MAPS */
+.location {
+    background-color: #F8F4EF;
+    text-align: center;
+}
+
+.location-description {
+    max-width: 450px;
+    margin: 0 auto 30px;
+    color: #81756B;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.location-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    background-color: #F2E9E2;
+    border: 1px solid #E8D8D0;
+    border-radius: 8px;
+}
+
+.location-card h3 {
+    font-size: 23px;
+    font-weight: normal;
+    color: #55483F;
+    margin-bottom: 15px;
+}
+
+.venue-name {
+    color: #A88963;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.venue-address {
+    color: #81756B;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.map-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 6px;
+    margin-bottom: 25px;
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    border: none;
+}
+
+.map-button {
+    display: inline-block;
+    background-color: #C6A77B;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.4s ease;
+}
+
+.map-button:hover {
+    background-color: #A88963;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE GOOGLE MAPS */
+@media (max-width: 600px) {
+
+    .location-card {
+        padding: 20px 12px;
+    }
+
+    .map-container iframe {
+        height: 280px;
+    }
+
+}
+
+
+/* TOMBOL MUSIK */
+.music-control {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+}
+
+#musicButton {
+    background-color: #C6A77B;
+    color: white;
+    border: 1px solid #E8D8D0;
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-size: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(80, 60, 45, 0.15);
+}
+
+#musicButton:hover {
+    background-color: #A88963;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+
+    .music-control {
+        right: 12px;
+        bottom: 12px;
+    }
+
+    #musicButton {
+        padding: 10px 15px;
+        font-size: 11px;
+    }
+
+}
+
+/* RSVP SECTION */
+.rsvp {
+    background-color: #F8F4EF;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.rsvp-description {
+    max-width: 450px;
+    margin: 0 auto 35px;
+    color: #81756B;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.rsvp-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background-color: #F2E9E2;
+    border: 1px solid #E8D8D0;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #55483F;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #DCCDC3;
+    border-radius: 5px;
+    background-color: #FAF8F5;
+    color: #55483F;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #C6A77B;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.rsvp-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background-color: #C6A77B;
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rsvp-button:hover {
+    background-color: #A88963;
+}
+
+@media (max-width: 600px) {
+    .rsvp {
+        padding: 65px 20px;
+    }
+
+    .rsvp-card {
+        padding: 22px 16px;
+    }
+}
+
+/* VINYL MUSIC PLAYER */
+
+/* MUSIC PLAYER VINYL */
+
+.music-control {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+}
+
+#musicButton {
+    width: 64px;
+    height: 64px;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.music-control {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+}
+
+/* Piringan hitam */
+.vinyl-record {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px;
+
+    border-radius: 50%;
+
+    background:
+        repeating-radial-gradient(
+            circle,
+            #171717 0px,
+            #171717 2px,
+            #444 3px,
+            #171717 4px
+        );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* Foto di tengah piringan */
+.vinyl-record img {
+    width: 22px !important;
+    height: 22px !important;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 2px solid #D6B47F;
+    display: block;
+}
+
+/* Animasi piringan */
+.vinyl-record.playing {
+    animation: rotateVinyl 3s linear infinite;
+}
+
+@keyframes rotateVinyl {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* CLOSING SECTION */
+
+.closing {
+    min-height: 500px;
+    padding: 100px 25px;
+
+    background-color: #F2E9E2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.closing-content {
+    max-width: 600px;
+    margin: auto;
+}
+
+.closing-label {
+    color: #A88963;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.closing h2 {
+    color: #55483F;
+    font-size: 55px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.closing-description {
+    color: #81756B;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.closing-prayer {
+    color: #81756B;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.closing-divider {
+    width: 80px;
+    height: 1px;
+    background-color: #C6A77B;
+    margin: 35px auto;
+}
+
+.closing h3 {
+    color: #A88963;
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.closing-date {
+    color: #81756B;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 600px) {
+    .closing {
+        min-height: 450px;
+        padding: 75px 25px;
+    }
+
+    .closing h2 {
+        font-size: 42px;
+    }
+
+    .closing-description {
+        font-size: 13px;
+    }
+
+    .closing h3 {
+        font-size: 24px;
+    }
+}
